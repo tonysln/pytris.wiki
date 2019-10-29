@@ -18,7 +18,7 @@ The most important part of our game is the GRID, which handles movement, saving 
 
 When a random shape gets chosen, it is appended to the grid. The player can rotate it and shift it around. When the shape touches other shapes from above or hits the bottom row on the board, it gets converted into a saved form. 
 
-Every time the random active shape checks for any saved shapes below it and checks the side each time a player tries to shift it. Before rotating, the active shape checks if the rotated version of it fits into the current position.
+Every time the random active shape moves down, it checks for any saved shapes below it and also checks the side each time a player tries to shift it. Before rotating, the active shape checks if the rotated version of it fits into the current position.
 
 ### The counters
 
