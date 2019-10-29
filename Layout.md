@@ -28,7 +28,7 @@ The main downwards movement happens every N frames, depending on the difficulty.
 
 The same technique is used for the shapes shifting left and right. If the L/R buttons are held for more than N milliseconds, other special counters let them move only with delays between each jump from one block to the next one.
 
-### Drawing the grid
+### Draw the grid
 
 While most of the game happens on the GRID, there has to be a way to display everything. For that, we use rectangles and lines, provided by pygame.
 
