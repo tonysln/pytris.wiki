@@ -10,7 +10,7 @@ Function `start_gui()` is the first function that gets executed after loading in
 
 The `run_game()` function is the biggest main function, responsible for running the game. Shapes and colors are read from the configuration file and saved into dictionaries, an empty main grid is created and many other variables set up during initialization. 
 
-After everything is set up, a pygame loop gets started at a locked framerate. Each frame a number of functions is activated. _More on functions ... add link here_. 
+After everything is set up, a pygame loop gets started at a locked framerate. Each frame, a number of functions are activated. _More on functions ... add link here_. 
 
 ### The GRID
 
